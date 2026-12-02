@@ -11,7 +11,6 @@ public class Student {
 			 System.out.println(studentId+" "+studentName+" "+courseName+" "+marks);
 			 System.out.println(collegeName+""+principalName);
 		 }
-	
 
 		public static void main(String[] args) {
 			Student s=new Student();
