@@ -24,12 +24,5 @@ public class Student {
 				s1. studentName="vali";
 				 s1.courseName="bsc";
 				s1. marks=75;
-				
-			 
-			
-			
-				
-
-	}
-
-}
+		}
+				}
